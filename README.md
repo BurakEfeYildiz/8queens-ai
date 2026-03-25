@@ -6,7 +6,6 @@ Python implementation of the 8 queens problem using hill climbing with random re
 
 - `main_tr.py`: Turkish comments and Turkish console output
 - `main_en.py`: English comments and English console output
-- `main.py`: Original version kept as-is
 
 ## What it does
 
